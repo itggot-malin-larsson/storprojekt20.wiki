@@ -1,3 +1,6 @@
+### 2020-04-16
+Idag jobbade jag på att lösa ett problem jag fick gällande dislikes och likes. Jag hade kopplat likes-funktionen till databasen och allt fungerade bra. Det blev problem när jag sedan skulle göra samma med dislikes eftersom jag inte ville att profiler som redan blivit liked eller disliked skulle vara synliga och jag visste inte hur jag skulle göra detta med hjälp av SQL. Jag var tvungen att ändra namn på några columns i mina tables eftersom det annars blev strul när flera saker hette samma sak. Nästa lektion ska jag göra klart funktionerna att gilla och ogilla samt fortsätta med något annat om jag hinner exempelvis inloggning.
+
 ### 2020-02-06
 Idag började jag programmera. Jag skapade den första sidan samt en sida med ett formulär där man kan registrera sig. Nästa lektion ska jag koppla databasen så man kan spara ner lösenord samt användarnamn.
 
